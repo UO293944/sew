@@ -42,17 +42,17 @@
     </referencias>
 
     <galeriaFotos>
-        <foto>Puzol.jpg</foto>
-        <foto>Barx.jpg</foto>
-        <foto>Xeraco.jpg</foto>
+        <foto>multimedia/Puzol.jpg</foto>
+        <foto>multimedia/Barx.jpg</foto>
+        <foto>multimedia/Xeraco.jpg</foto>
     </galeriaFotos>
 
     <galeriaVideos>
-        <video>Resumen_etapa8.mp4</video>
+        <video>multimedia/Resumen_etapa8.mp4</video>
     </galeriaVideos>
 
     <galeriaPodcasts>
-        <podcast>Podcast_etapa8_Safor.mp3</podcast>
+        <podcast>multimedia/Podcast_etapa8_Safor.mp3</podcast>
     </galeriaPodcasts>
 
     <hitos>

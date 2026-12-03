@@ -222,6 +222,18 @@ form textarea {
     table {
         max-width: 100%;
     }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 003*/
+    main > section > img {
+        max-width: 100%;
+        height: auto;
+    }
 }
 
 @media (max-width: 768px) {
@@ -240,5 +252,10 @@ form textarea {
     header > nav {
         display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
         flex-direction: column;
+    }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%; /* El carrusel ocupa todo el ancho de la pantalla */
     }
 }

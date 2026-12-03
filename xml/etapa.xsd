@@ -165,7 +165,7 @@
 	<xs:element name="foto">
 		<xs:simpleType>
 			<xs:restriction base="xs:string">
-				<xs:pattern value="[^\s/\\]+\.(jpg|jpeg|png|gif|webp)" />
+				<xs:pattern value="multimedia/[^\s/\\]+\.(jpg|jpeg|png|gif|webp)" />
 			</xs:restriction>
 		</xs:simpleType>
 	</xs:element>
@@ -179,7 +179,7 @@
 	<xs:element name="video">
 		<xs:simpleType>
 			<xs:restriction base="xs:string">
-				<xs:pattern value="[^\s/\\]+\.(mp4|webm|ogv)" />
+				<xs:pattern value="multimedia/[^\s/\\]+\.(mp4|webm|ogv)" />
 			</xs:restriction>
 		</xs:simpleType>
 	</xs:element>
@@ -193,7 +193,7 @@
 	<xs:element name="podcast">
 		<xs:simpleType>
 			<xs:restriction base="xs:string">
-				<xs:pattern value="[^\s/\\]+\.(mp3|ogg|wav)" />
+				<xs:pattern value="multimedia/[^\s/\\]+\.(mp3|ogg|wav)" />
 			</xs:restriction>
 		</xs:simpleType>
 	</xs:element>
